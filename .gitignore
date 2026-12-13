@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+.pnpm-store/
+*.sqlite*
+*.db*
+*.zip
+*.log
+.env*
+*.pem
+*.key
+.DS_Store
+.foodrush*
+.idea/
+.vscode/

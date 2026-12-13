@@ -1,0 +1,4 @@
+allowBuilds: {}
+overrides:
+  body-parser: 2.4.0
+  ip-address: 10.7.4
